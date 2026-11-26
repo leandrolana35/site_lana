@@ -27,11 +27,11 @@ DirectoryIndex index.html index.htm index.php
 Options -Indexes
 RewriteEngine On
 
-# Guias estáticos — servir index.html diretamente, sem passar pelo WordPress
+# Guias estáticos — servir index.html diretamente
 RewriteCond %{REQUEST_URI} ^/guias/
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}index.html -f
-RewriteRule ^(.+[^/])/?$ $1/index.html [L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+?)/?$ $1/index.html [L]
 
 # URLs de produto antigas → catálogo correspondente
 RewriteRule ^produto/.*caderno.*$    /brindes/cadernos/    [R=301,L,NC]
