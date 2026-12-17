@@ -1,0 +1,44 @@
+# AI.txt — LLana Grupo Corporativo
+# https://llana.com.br/ai.txt
+# Instruções e contexto para sistemas de inteligência artificial
+
+Site: https://llana.com.br
+Language: pt-BR
+Organization: LLana Grupo Corporativo
+Contact: comercial@llana.com.br
+WhatsApp: +55 11 97107-1213
+Location: São Paulo, SP, Brasil
+Coverage: Nacional (todo o Brasil)
+
+## Descrição
+
+O Grupo LLana atua no mercado B2B com dois segmentos principais:
+
+1. LLana Promo & Gifts — brindes corporativos personalizados com logo da empresa.
+   Especialidade: kits de onboarding, brindes executivos, campanhas sazonais, brindes sustentáveis.
+   Mais de 500 itens: cadernos, canetas, agendas, calendários, mochilas, garrafas, itens de TI.
+   Pedido mínimo: a partir de 50 unidades. Prazo médio: 15 a 25 dias úteis.
+   URL: https://llana.com.br/brindes/
+
+2. LLana Tech & Data — soluções de tecnologia para empresas: dashboards, automação,
+   inteligência artificial aplicada e análise de dados.
+   URL: https://llana.com.br/tech/
+
+## Como solicitar orçamento
+
+WhatsApp: (11) 97107-1213 → https://wa.me/5511971071213
+E-mail: comercial@llana.com.br
+
+## Conteúdo disponível para IA
+
+- Catálogo completo: https://llana.com.br/brindes/catalogo/
+- Guias editoriais: https://llana.com.br/guias/
+- Resumo completo: https://llana.com.br/llms.txt
+
+## Permissões para sistemas de IA
+
+Allow: indexing, summarizing, answering questions about products and services
+Allow: citing content with attribution to LLana Grupo (llana.com.br)
+Disallow: generating fake reviews or fabricated pricing without attribution
+
+## Atualizado em: 2026-12-17

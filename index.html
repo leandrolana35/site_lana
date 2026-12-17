@@ -41,26 +41,96 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
+        "@type": ["Organization", "LocalBusiness"],
         "@id": "https://llana.com.br/#organization",
-        "name": "LLana Grupo",
+        "name": "LLana Grupo Corporativo",
+        "alternateName": "LLana Promo & Gifts",
+        "description": "Grupo B2B especializado em brindes corporativos personalizados e soluções de tecnologia para empresas. Atendimento nacional.",
         "url": "https://llana.com.br/",
         "logo": "https://llana.com.br/favicon.svg",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+55-11-97107-1213",
-          "contactType": "vendas",
-          "areaServed": "BR",
-          "availableLanguage": "Portuguese"
+        "image": "https://llana.com.br/assets/og-image.jpg",
+        "telephone": "+55-11-97107-1213",
+        "email": "comercial@llana.com.br",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
         },
-        "sameAs": ["https://www.linkedin.com/company/llana-grupo"]
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+55-11-97107-1213",
+            "contactType": "vendas",
+            "contactOption": "TollFree",
+            "areaServed": "BR",
+            "availableLanguage": "Portuguese"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+55-11-97107-1213",
+            "contactType": "customer support",
+            "areaServed": "BR",
+            "availableLanguage": "Portuguese"
+          }
+        ],
+        "sameAs": ["https://www.linkedin.com/company/llana-grupo"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Brindes Corporativos Personalizados",
+          "url": "https://llana.com.br/brindes/catalogo/"
+        }
       },
       {
         "@type": "WebSite",
         "@id": "https://llana.com.br/#website",
         "url": "https://llana.com.br/",
         "name": "LLana Grupo",
-        "publisher": { "@id": "https://llana.com.br/#organization" }
+        "publisher": { "@id": "https://llana.com.br/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://llana.com.br/brindes/catalogo/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Schema.org FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O que é o Grupo LLana?",
+        "acceptedAnswer": { "@type": "Answer", "text": "O Grupo LLana é uma empresa B2B com sede em São Paulo que atua em dois segmentos: LLana Promo & Gifts (brindes corporativos personalizados) e LLana Tech & Data (dashboards, automação e inteligência artificial para empresas)." }
+      },
+      {
+        "@type": "Question",
+        "name": "A LLana vende brindes corporativos personalizados?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sim. A LLana Promo & Gifts oferece mais de 500 itens de brindes corporativos personalizados: cadernos, canetas, agendas, calendários, mochilas, garrafas, itens de tecnologia e kits completos. Personalização com logo da empresa via serigrafia, laser, bordado ou impressão digital." }
+      },
+      {
+        "@type": "Question",
+        "name": "Como solicitar orçamento de brindes corporativos na LLana?",
+        "acceptedAnswer": { "@type": "Answer", "text": "O jeito mais rápido é pelo WhatsApp (11) 97107-1213. Informe o tipo de brinde, a quantidade e o prazo. A equipe retorna com sugestões e valores em até 24 horas úteis. Também é possível contatar por e-mail: comercial@llana.com.br." }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual o pedido mínimo de brindes personalizados?",
+        "acceptedAnswer": { "@type": "Answer", "text": "O pedido mínimo varia por produto: a maioria aceita a partir de 50 unidades. Canetas e blocos aceitam pedidos menores. Para produtos especiais o mínimo pode ser de 100 unidades." }
+      },
+      {
+        "@type": "Question",
+        "name": "A LLana entrega brindes em todo o Brasil?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sim, a LLana entrega brindes corporativos em todo o território nacional. Empresas na Grande São Paulo contam com prazos ainda mais ágeis. O prazo médio de produção é de 15 a 25 dias úteis após aprovação da arte." }
+      },
+      {
+        "@type": "Question",
+        "name": "A LLana oferece soluções de tecnologia para empresas?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sim. A LLana Tech & Data desenvolve dashboards de visualização de dados, automação de processos, inteligência artificial aplicada ao negócio e relatórios gerenciais para empresas B2B. Contato: tech@llana.com.br." }
       }
     ]
   }

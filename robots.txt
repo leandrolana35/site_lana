@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 
 Sitemap: https://llana.com.br/sitemap.xml
+AI-info: https://llana.com.br/ai.txt
+AI-info: https://llana.com.br/llms.txt
 
 # AI crawlers
 User-agent: GPTBot
